@@ -1,0 +1,54 @@
+# Credentials & secrets
+.env
+.env.*
+*.pem
+*.key
+*.p8
+credentials.json
+secrets.yaml
+connection.toml
+connections.toml
+**/keys/
+*.der
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.venv/
+pip-log.txt
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+*.tmp
+
+# Snowflake CLI
+.snowflake/
+snowflake.local.toml
+
+# Build artifacts
+dist/
+build/
+*.egg-info/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Logs
+*.log
+logs/
+
+# Cortex Code internal
+.cortex/
