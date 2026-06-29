@@ -18,13 +18,13 @@ SNOWFLAKE.ACCOUNT_USAGE       ANALYTICS_DEV_DB.COCO_TRACKING
 │ CORTEX_CODE_DESKTOP │──┼───▶│  ├─ DT_DAILY_SUMMARY         │
 │ CORTEX_CODE_SNOWSIG │──┘    │  ├─ DT_USER_DAILY_METRICS    │
 │ QUERY_HISTORY       │──────▶│  ├─ VW_COCO_QUERY_ACTIVITY   │
-└─────────────────────┘       │  ├─ 7 Analytics Views         │
-                              │  ├─ Semantic View (SV)         │
-                              │  ├─ Cortex Agent               │
-                              │  ├─ Cortex Search              │
-                              │  ├─ Alerts (3)                 │
-                              │  ├─ Tasks (3)                  │
-                              │  └─ Streamlit Dashboard        │
+└─────────────────────┘       │  ├─ 7 Analytics Views        │
+                              │  ├─ Semantic View (SV)       │
+                              │  ├─ Cortex Agent             │
+                              │  ├─ Cortex Search            │
+                              │  ├─ Alerts (3)               │
+                              │  ├─ Tasks (3)                │
+                              │  └─ Streamlit Dashboard      │
                               └──────────────────────────────┘
 ```
 
